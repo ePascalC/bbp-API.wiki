@@ -24,7 +24,7 @@ For now:
 "permalink":"http:\/\/example.com\/forums\/forum\/drinks\/beer\/",  
 "content":"",  
 "type":"forum",  
-"topics":[{"id":6045,"title":"Test mention 1","reply_count":"7","permalink":"http:\/\/example.com\/forums\/forum\/drinks\/beer\/"},{"id":5408,"title":"test post 1","reply_count":"1","permalink":"http:\/\/example.com\/forums\/forum\/drinks\/beer\/"}]  
+"topics":[{"id":6045,"title":"Test mention 1","reply_count":"7","permalink":"http:\/\/example.com\/forums\/topic\/bbpress-help\/"},{"id":5408,"title":"test post 1","reply_count":"1","permalink":"http:\/\/example.com\/forums\/topic\/test-post-1-6\/"}]  
 }
 
 Standard from post would be:
