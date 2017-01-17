@@ -1,16 +1,16 @@
 # Overview
 The following routes will be created:
 * /bbp-api/forums
-* /bbp-api/forums/<id>
+* /bbp-api/forums/_id_
 * /bbp-api/topics
-* /bbp-api/topics/<id>
-* /bbp-api/topics/<id>/replies
+* /bbp-api/topics/_id_
+* /bbp-api/topics/_id_/replies
 * /bbp-api/replies
-* /bbp-api/replies/<id>
+* /bbp-api/replies/_id_
 * /bbp-api/tags
-* /bbp-api/tags/<tag>
+* /bbp-api/tags/_tag_
 * /bbp-api/users
-* /bbp-api/users/<user>/topics
+* /bbp-api/users/_user_/topics
 
 # Details:
 
