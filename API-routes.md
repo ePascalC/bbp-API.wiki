@@ -13,7 +13,7 @@ The following routes will be created:
 # Details:
 
 ## /bbp-api/forums
-[{
+[{  
 "id":999,  
 "date":"2015-10-20T18:21:16",  
 "date_gmt":"2015-10-20T16:21:16",  
