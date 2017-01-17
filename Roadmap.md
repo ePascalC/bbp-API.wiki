@@ -21,3 +21,6 @@ The assumptions are:
 
 ## Phase 3
 - [ ] Extend to users, tags
+
+## Phase 4
+- [ ] Authentication hardening
