@@ -7,6 +7,8 @@ The following routes will be created:
 * /bbp-api/topics/<id>/replies
 * /bbp-api/replies
 * /bbp-api/replies/<id>
+* /bbp-api/tags
+* /bbp-api/tags/<tag>
 * /bbp-api/users
 * /bbp-api/users/<user>/topics
 
