@@ -23,6 +23,7 @@ The assumptions are:
 - [ ] Extend to users, tags
 - [ ] Admin options (expose full user name or not, cut contents at e.g. 50chars, etc)
 - [ ] Translation-ready for translate.wordpress.org
+- [ ] Error checking: give back correct errors if no data found (404 page, error codes)
 
 ## Phase 4
 - [ ] Authentication hardening
