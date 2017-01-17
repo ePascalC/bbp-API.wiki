@@ -21,6 +21,8 @@ The assumptions are:
 
 ## Phase 3
 - [ ] Extend to users, tags
+- [ ] Admin options (expose full user name or not, cut contents at e.g. 50chars, etc)
+- [ ] Translation-ready for translate.wordpress.org
 
 ## Phase 4
 - [ ] Authentication hardening
