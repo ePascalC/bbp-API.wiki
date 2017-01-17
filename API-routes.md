@@ -14,9 +14,9 @@ The following routes will be created:
 
 ## /bbp-api/forums
 [{
-"id":999,
-"date":"2015-10-20T18:21:16",
-"date_gmt":"2015-10-20T16:21:16",
+"id":999,  
+"date":"2015-10-20T18:21:16",  
+"date_gmt":"2015-10-20T16:21:16",  
 "guid":{"rendered":"http:\/\/example.com\/?post_type=forum&#038;p=999"},
 "modified":"2015-10-20T18:21:16",
 "modified_gmt":"2015-10-20T16:21:16",
