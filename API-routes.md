@@ -10,6 +10,7 @@ The following routes will be created:
 * /bbp-api/tags/_topic-tag_
 * /bbp-api/users
 * /bbp-api/users/_user_/topics
+* /bbp-api/stats
 
 # Details:
 
