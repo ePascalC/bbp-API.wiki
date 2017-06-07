@@ -1,20 +1,20 @@
 # Overview
-The following routes will be created:
-* /bbp-api/forums
-* /bbp-api/forums/_id_
-* /bbp-api/topics
-* /bbp-api/topics/_id_
-* /bbp-api/replies
-* /bbp-api/replies/_id_
-* /bbp-api/topic-tags
-* /bbp-api/topic-tags/_topic-tag-name_
-* /bbp-api/users
-* /bbp-api/users/_user_/topics
-* /bbp-api/stats
+The following routes will be created (so under example.com/wp-json/bbp-api/v1/):
+* /forums
+* /forums/_id_
+* /topics
+* /topics/_id_
+* /replies
+* /replies/_id_
+* /topic-tags
+* /topic-tags/_topic-tag-name_
+* /users
+* /users/_user_/topics
+* /stats
 
 # Details:
 
-## /bbp-api/forums/999
+## /bbp-api/v1/forums/999
 For now:
 {  
 "id":999,  
